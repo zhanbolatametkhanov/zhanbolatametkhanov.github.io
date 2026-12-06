@@ -116,29 +116,6 @@
       border: 4px solid #fff; box-shadow: 0 8px 24px rgba(32,32,43,.12);
       background: #ececf0;
     }
-    .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .map-card {
-      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
-      padding: 18px; box-shadow: 0 8px 28px rgba(35,29,58,.035); overflow: hidden;
-    }
-    .map-card h3 { margin: 0 0 4px; font-size: 1.12rem; letter-spacing: -.035em; }
-    .map-card p { margin: 0 0 14px; color: var(--muted); font-size: .84rem; }
-    .kazakhstan-flag-panel {
-      min-height: 290px; display: flex; align-items: center; justify-content: center;
-      padding: 28px; border-radius: 14px; background: #eef3f7;
-    }
-    .kazakhstan-flag-panel img {
-      display: block; width: min(100%, 430px); height: auto; aspect-ratio: 1.5 / 1;
-      object-fit: contain; border-radius: 4px; box-shadow: 0 12px 30px rgba(0,0,0,.14);
-    }
-    .flag-card-caption { margin: 12px 0 0 !important; color: var(--muted); font-size: .8rem !important; }
-    .map-frame {
-      display: block; width: 100%; height: 290px; border: 0; border-radius: 14px;
-      background: var(--paper-2);
-    }
-    .map-link { display: inline-block; margin-top: 12px; color: var(--purple-dark); font-size: .82rem; font-weight: 700; text-decoration: none; }
-    .map-link:hover { text-decoration: underline; }
-    .map-attribution { color: var(--muted); font-size: .72rem; margin-top: 14px; }
     .international-panel {
       margin-top: 22px; padding: 24px; border: 1px solid var(--line);
       border-radius: var(--radius); background: rgba(255,255,255,.48);
@@ -269,9 +246,6 @@
       .hero-intro { font-size: 1rem; }
       .profile-card { padding: 23px; }
       .profile-photo { width: 104px; height: 104px; flex-basis: 104px; }
-      .location-grid { grid-template-columns: 1fr; }
-      .map-frame { height: 260px; }
-      .kazakhstan-flag-panel { min-height: 230px; padding: 20px; }
       .flag-item { flex: 1 1 100%; }
       .section { padding: 64px 0; }
       .section-heading { display: block; }
@@ -593,36 +567,14 @@
           <p class="section-note">My professional base is Astana, Kazakhstan, with academic and professional experience in Hungary and Germany and a wider European outlook.</p>
         </div>
 
-        <div class="location-grid">
-          <article class="map-card">
-            <h3>Kazakhstan</h3>
-            <p>My home country</p>
-            <div class="kazakhstan-flag-panel" role="img" aria-label="Flag of Kazakhstan">
-              <img src="assets/flag-kazakhstan.svg" alt="Flag of Kazakhstan">
-            </div>
-            <p class="flag-card-caption">Astana, Kazakhstan · Based in Kazakhstan</p>
-            <a class="map-link" href="https://www.openstreetmap.org/?mlat=51.1694&mlon=71.4491#map=5/48.0196/66.9237" target="_blank" rel="noopener noreferrer">View Kazakhstan on OpenStreetMap ↗</a>
-          </article>
-
-          <article class="map-card">
-            <h3>Kazakhstan</h3>
-            <p>Country overview with the capital marked</p>
-            <iframe
-              class="map-frame"
-              title="Map of Kazakhstan with Astana marked"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=46.4%2C40.5%2C87.3%2C55.5&layer=mapnik&marker=51.1694%2C71.4491"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen></iframe>
-            <a class="map-link" href="https://www.openstreetmap.org/?mlat=51.1694&mlon=71.4491#map=5/48.0196/66.9237" target="_blank" rel="noopener noreferrer">Open Kazakhstan map ↗</a>
-          </article>
-        </div>
-        <p class="map-attribution">Map data and map tiles © OpenStreetMap contributors. The maps are interactive and can be zoomed and moved.</p>
-
         <div class="international-panel">
           <h3>My European academic and international connections</h3>
           <p>Hungary and Germany are important parts of my education and professional journey. The European Union flag represents the wider European context.</p>
           <div class="flag-list">
+            <div class="flag-item">
+              <img src="assets/flag-kazakhstan.svg" alt="Flag of Kazakhstan">
+              <div><strong>Kazakhstan</strong><span>Home country · Based in Astana</span></div>
+            </div>
             <div class="flag-item">
               <img src="assets/flag-hungary.svg" alt="Flag of Hungary">
               <div><strong>Hungary</strong><span>Education & professional experience</span></div>

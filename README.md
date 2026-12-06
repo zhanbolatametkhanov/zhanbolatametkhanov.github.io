@@ -12,7 +12,7 @@ A responsive, single-page personal portfolio website.
 - `assets/flag-germany.svg` — Germany flag.
 - `assets/flag-european-union.svg` — European Union flag.
 
-The location section embeds interactive maps from OpenStreetMap and includes attribution.
+The international profile section displays Kazakhstan, Hungary, Germany, and European Union flags.
 
 ## Preview locally
 Open `index.html` in a modern browser. Map tiles require an internet connection.
