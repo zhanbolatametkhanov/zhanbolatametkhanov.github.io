@@ -7,7 +7,6 @@ A responsive, single-page personal portfolio website.
 - `favicon.svg` — website icon.
 - `assets/Zhanbolat-Ametkhanov-CV.pdf` — downloadable CV.
 - `assets/Photo-For-Resume.webp` — profile portrait.
-- `assets/flag-kazakhstan.svg` — Kazakhstan national flag.
 - `assets/flag-hungary.svg` — Hungary flag.
 - `assets/flag-germany.svg` — Germany flag.
 - `assets/flag-european-union.svg` — European Union flag.
@@ -22,3 +21,5 @@ Upload the contents of this folder to the root of the repository `zhanbolatametk
 
 ## Before publishing
 Review public contact details and the downloadable CV to ensure they are information you want to make public.
+
+The Kazakhstan flag is displayed using the official image hosted by the Government of Kazakhstan: https://primeminister.kz/assets/media/flag-kz.jpg
